@@ -1,14 +1,18 @@
 # Compiler Design Lab Programs
 
+## Student Details
+
+- **Name:** Satyam Sharma
+- **Roll Number:** 2472175
+- **Course:** B.Tech CSE
+- **Subject:** Compiler Design
+- **Programming Language:** Python 3
+
 ## About the Project
 
 This repository contains Python implementations of important parsing techniques used in Compiler Design.
 
 The main objective of this project is to understand how different parsing techniques work and how they are used in the syntax analysis phase of a compiler.
-
-## Programming Language
-
-- Python 3
 
 ## List of Programs
 
@@ -45,13 +49,11 @@ Replace the filename with the program you want to execute.
 
 ## Learning Outcomes
 
-By completing these programs, we understand:
-
-- The working of top-down parsing techniques.
-- The working of bottom-up parsing techniques.
-- Grammar and syntax analysis.
-- The difference between LL and LR parsing techniques.
-- How parsers accept or reject input strings.
+- Understanding top-down parsing techniques.
+- Understanding bottom-up parsing techniques.
+- Learning grammar and syntax analysis.
+- Understanding the difference between LL and LR parsing.
+- Learning how parsers accept or reject input strings.
 
 ## Conclusion
 
@@ -59,6 +61,6 @@ This project provides practical understanding of different parsing techniques us
 
 ---
 
-**Project:** Compiler Design Lab Programs  
-**Language:** Python  
-**Repository:** Compiler-Design
+**Submitted by:** Satyam Sharma  
+**Roll Number:** 2472175  
+**Project:** Compiler Design Lab Programs
